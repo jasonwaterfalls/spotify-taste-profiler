@@ -1,0 +1,12 @@
+[project]
+name = "spotify-taste-profiler"
+version = "0.1.0"
+description = "Normalize Spotify data into AI-ready taste profiles for Prompted Playlist optimization"
+requires-python = ">=3.11"
+dependencies = [
+    "requests>=2.31",
+    "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]

@@ -1,0 +1,19 @@
+{
+  "festivalId" : "govball2026",
+  "userId" : "70ff65df0a9c49b783e0cae0389e88f9",
+  "totalArtistsMatched" : 16,
+  "userLineupMatchPercentile" : 16,
+  "festivalPersona" : "WRISTBAND VETERAN",
+  "topArtists" : [ {
+    "name" : "flipturn"
+  }, {
+    "name" : "Arcy Drive"
+  }, {
+    "name" : "Baby Keem"
+  }, {
+    "name" : "Del Water Gap"
+  }, {
+    "name" : "A$AP Rocky"
+  } ],
+  "topDiscoveryArtists" : [ ]
+}

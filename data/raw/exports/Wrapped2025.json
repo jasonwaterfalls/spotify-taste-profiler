@@ -1,0 +1,380 @@
+{
+  "topArtists" : {
+    "topArtistUris" : [ "spotify:artist:67qogtRNI0GjUr8PlaG6Zh", "spotify:artist:4qU7IJSReZnsLy5907Mtau", "spotify:artist:6cSxzHrQgGc4I4Ck5Gewej", "spotify:artist:0wyMPXGfOuQzNR54ujR9Ix", "spotify:artist:3P3iJ6AlAdlb4tYAu00Fhk" ],
+    "numUniqueArtists" : 1630,
+    "topNPercentileFan" : 0.006405181,
+    "topArtistMsPlayed" : 49292765
+  },
+  "topPodcasts" : {
+    "topPodcastsUri" : [ "spotify:show:1Dtm3TQpI8TyfYNevICKee" ],
+    "topPodcastMilliseconds" : 267918172,
+    "topPodcastPercentage" : 0.11684729,
+    "totalPodcastMilliseconds" : 273657442
+  },
+  "topTracks" : {
+    "topTracks" : [ {
+      "trackUri" : "spotify:track:1juFn2eqd74iTPl0RyYRiX",
+      "count" : 58,
+      "msPlayed" : 8744347
+    }, {
+      "trackUri" : "spotify:track:6n7Aj8Ok0kyktLxFjcUreo",
+      "count" : 53,
+      "msPlayed" : 10578172
+    }, {
+      "trackUri" : "spotify:track:524K0DC2JG6b2XSKyU5Cno",
+      "count" : 53,
+      "msPlayed" : 16408712
+    }, {
+      "trackUri" : "spotify:track:6R81LNxCNqY9c1TXCuyvXq",
+      "count" : 51,
+      "msPlayed" : 12195057
+    }, {
+      "trackUri" : "spotify:track:2R3I5DiDf8bLz2QjrPmUpk",
+      "count" : 51,
+      "msPlayed" : 12488265
+    } ],
+    "numUniqueTracks" : 2009
+  },
+  "yearlyMetrics" : {
+    "totalMsListened" : 1676847301
+  },
+  "topAlbums" : {
+    "topAlbums" : [ "spotify:album:6swcZeJGkihDlNt2y8pPEa", "spotify:album:0BQI6Jdpl5AgFcRAkLPPWm" ],
+    "numCompletedAlbums" : 2,
+    "topAlbumTimePlayed" : 179
+  },
+  "topGenres" : {
+    "topGenres" : [ "spotify:concept:71Z2bwD7zMWwUzYs9rdq0j", "spotify:concept:6TO6HuqytJ2diDOG2IubEs", "spotify:concept:6HmfjrBSjLZsidG2E8Iggk", "spotify:concept:13sVL1P1RFs4VHv5OotlEM", "spotify:concept:22dyTufFG7UUuUTv3Sxxr1" ],
+    "totalNumGenres" : 201
+  },
+  "clubs" : {
+    "userClub" : "FULL_CHARGE_CREW",
+    "percentInClub" : 0.20449942,
+    "role" : "RECRUITER",
+    "artists" : [ "spotify:artist:67qogtRNI0GjUr8PlaG6Zh", "spotify:artist:25oLRSUjJk4YHNUsQXk7Ut", "spotify:artist:3NJ94iuAmmMjbszODYT6pO", "spotify:artist:6mmSS7itNWKbapgG2eZbIg", "spotify:artist:5ttgIeUVka6FLyi00Uu5h8", "spotify:artist:1PbO7aQiVeKbGp8GYWDL9C" ]
+  },
+  "listeningAge" : {
+    "listeningAge" : 22,
+    "windowStartYear" : 2010,
+    "decadePhase" : "late"
+  },
+  "party" : {
+    "avgTrackPopularityScore" : 0.5655362010002136,
+    "numSharesAllContent" : 50,
+    "percentMusicSkips" : 42.48393630981445,
+    "weightedMsAvgTempo" : 123.91649401896797,
+    "absoluteChaosRankingScore" : 201.0,
+    "topArtistUris" : [ "spotify:artist:67qogtRNI0GjUr8PlaG6Zh", "spotify:artist:4qU7IJSReZnsLy5907Mtau", "spotify:artist:6cSxzHrQgGc4I4Ck5Gewej", "spotify:artist:0wyMPXGfOuQzNR54ujR9Ix", "spotify:artist:3P3iJ6AlAdlb4tYAu00Fhk", "spotify:artist:3gd8FJtBJtkRxdfbTu19U2", "spotify:artist:25oLRSUjJk4YHNUsQXk7Ut", "spotify:artist:40ZNYROS4zLfyyBSs2PGe2", "spotify:artist:3NJ94iuAmmMjbszODYT6pO", "spotify:artist:7FKTg75ADVMZgY3P9ZMRtH", "spotify:artist:2RQXRUsr4IW1f3mKyKsy4B", "spotify:artist:6mmSS7itNWKbapgG2eZbIg", "spotify:artist:13ZEDW6vyBF12HYcZRr4EV", "spotify:artist:2FXC3k01G6Gw61bmprjgqS", "spotify:artist:48vDIufGC8ujPuBiTxY8dm", "spotify:artist:6x9CKUBQ96VjXxKgGE5hIw", "spotify:artist:7kNqXtgeIwFtelmRjWv205", "spotify:artist:7o1TBmx7Ube5h2Czlam84O", "spotify:artist:5ttgIeUVka6FLyi00Uu5h8", "spotify:artist:1PbO7aQiVeKbGp8GYWDL9C", "spotify:artist:675tsBPpaZtqyiBwEf3ZEP", "spotify:artist:6DUKY45lfzxJLOfU0v9C0j", "spotify:artist:24kY0bUku58QhWv5WFFXaf", "spotify:artist:2tHFi6J76BSMMB6VyWIOeS", "spotify:artist:667OF1NoiLVYFJd4iSiTkt", "spotify:artist:3o0xJMKswwtXz2PhrRCHhJ", "spotify:artist:4JxRK2gxmri7L7OWaxnVD1", "spotify:artist:18Eu7uJEMPWwwt1QUdCglQ", "spotify:artist:3bLSAQPeix7Xm2e5Gtn48R", "spotify:artist:4LEiUm1SRbFMgfqnQTwUbQ", "spotify:artist:41pd7r1XBRsvdxY3vHEgib", "spotify:artist:7caEhKgBilB0MHIyWWWGsV", "spotify:artist:3mVwDyQRNVMy3ZNuTabf6f", "spotify:artist:1Uyqa2sdHm1bL5JK4IC4zc", "spotify:artist:33bzrYoIWLx5uox3y0VtHn", "spotify:artist:65o6y7GtoXzchyiJB3r9Ur", "spotify:artist:69tiO1fG8VWduDl3ji2qhI", "spotify:artist:2L9DVKDXY3W8uRl5TwLbMC", "spotify:artist:5he5w2lnU9x7JFhnwcekXX", "spotify:artist:76M2Ekj8bG8W7X2nbx2CpF", "spotify:artist:0WjVymtVEgb5528CBkKLPO", "spotify:artist:3ceQN2NVlLg1hgTzljDE4n", "spotify:artist:4W48hZAnAHVOC2c8WH8pcq", "spotify:artist:2CIMQHirSU0MQqyYHq0eOx", "spotify:artist:7gRGh8w4G9zaFJSaIYp8HH", "spotify:artist:1GERDglQrxe4ynLzcdG6qP", "spotify:artist:11jViYCACkNyqRlT08RMki", "spotify:artist:2S8ft2HNlQ2Ox9ltQZM1A5", "spotify:artist:4ew89Rjw5CRGDZJ7EdMvnS", "spotify:artist:5b5bt4mZQpJMoCRbiQ7diH" ],
+    "percentListenedTopArtist" : 3.51,
+    "topArtistUri" : "spotify:artist:67qogtRNI0GjUr8PlaG6Zh",
+    "totalNumListeningMinutes" : 27947,
+    "totalNumListeningDays" : 252,
+    "streakNumListeningDays" : 119,
+    "numArtistsDiscovered" : 475,
+    "artistsDiscovered" : [ "spotify:artist:015xd9ZzBLzvkIlgny78zc", "spotify:artist:01epL9hgF4G7guGkrnzR8a", "spotify:artist:02V9xHLkyNSvfSbJka7HhX", "spotify:artist:03IlJFWZVEYHlSKSBYlfAm", "spotify:artist:04RM1Idq4HPTR4aLqEr8MI", "spotify:artist:05GArk2WAfXphqEqjwVAN1", "spotify:artist:05I6krIHdVi1OFeF5ShrNb", "spotify:artist:07yfBvKGYrGLLxo4U7bbhv", "spotify:artist:07QJ2IEpirIQN3dlUomBxL", "spotify:artist:08A424FGXj1UO7bcVTxoFI", "spotify:artist:09vGbNLIBozsxDVFhRp7ZO", "spotify:artist:0aUArZHfdqnFPj0ASdHAoa", "spotify:artist:0g3BS5QoR5r6pOAg1tvwXv", "spotify:artist:0gCEvTSonJD4GLMZwBnMzg", "spotify:artist:0gRIS2Y8uAgl8KfjeTIqYm", "spotify:artist:0hBKnsxER0S51JUH21uYLi", "spotify:artist:0hNjIdUHXWhd0dilzi6c12", "spotify:artist:0hSgRl2U8kSaJLE2Di325f", "spotify:artist:0jcaMhfyinUx3Pj8w4nmWZ", "spotify:artist:0lidIulPhPCS2cN4qDatt7", "spotify:artist:0nuq0P5rPEpF6oFM4PTia5", "spotify:artist:0oeUpvxWsC8bWS6SnpU8b9", "spotify:artist:0p9ozwnqaVgVFSLMJAST4O", "spotify:artist:0q9jV5Ht9bBTX6pHgzRjRg", "spotify:artist:0qPGd8tOMHlFZt8EA1uLFY", "spotify:artist:0qQCr8kpPnhZHnnHoVtErD", "spotify:artist:0rSavBIQ6PthnW6brWugNL", "spotify:artist:0szWPxzzE8DVEfXFRCLBUb", "spotify:artist:0tgaHqkU1p7QhBUIzKXVU9", "spotify:artist:0tYrHjgdca0ZLPkR4P0eW4", "spotify:artist:0v6gOfGBclTSGu6agfXb23", "spotify:artist:0vrwPApXQrgJSpePdo8WHs", "spotify:artist:0wzqc7zZ1zbYety8jqIeYZ", "spotify:artist:0xwMjJn29gSNkQYNxc5IED", "spotify:artist:0ynzbXwyCzxicMKHBoOkSH", "spotify:artist:0yxXosvmqSm3INfMtkTjxh", "spotify:artist:0z9hynUsIjf0ddI4uHqPWX", "spotify:artist:0A1Qr8l43fIqhB5aItVaMy", "spotify:artist:0A3HlWZGV8WrCcqxKM2neg", "spotify:artist:0CMLhpz46GdjoSIM9QKkgj", "spotify:artist:0Dt63ItojW0cODVV6rYi6X", "spotify:artist:0EPb0J88Q9OxpOaaKA5teb", "spotify:artist:0FC1LIeQXKib0jOwZqeIwT", "spotify:artist:0G7KI9I5BApiXc5Sqpyil9", "spotify:artist:0Gz3QLw26RL5BtFXy1TIq9", "spotify:artist:0GYFiPuwjW4xyTfodxKEOL", "spotify:artist:0MyHfWjRKQIecnhLJfJay7", "spotify:artist:0Obcl00RkSejk0z0m4vUwT", "spotify:artist:0QhwCg3BpYWSTjARhxy7bf", "spotify:artist:0QrowybipCKUDnq5y10PD2" ],
+    "percentHappyTracks" : 10.579852759838104,
+    "percentChillTracks" : 16.274018585681915,
+    "percentPartyTracks" : 48.79854708019,
+    "trackStreams" : [ {
+      "track_uri" : "spotify:track:2aItqE80XMJIoSmPOIw5Yk"
+    }, {
+      "track_uri" : "spotify:track:2v44hHHEqXwjrfOgECZaZ4"
+    }, {
+      "track_uri" : "spotify:track:5kcBqydm7Lc0DYMf2B9Lkz"
+    } ]
+  },
+  "topArtistRace" : {
+    "topArtists" : [ {
+      "artistUri" : "spotify:artist:67qogtRNI0GjUr8PlaG6Zh",
+      "monthsStats" : [ {
+        "rank" : 1,
+        "month" : "JANUARY",
+        "trailSize" : "VERY_HIGH"
+      }, {
+        "rank" : 1,
+        "month" : "FEBRUARY",
+        "trailSize" : "VERY_HIGH"
+      }, {
+        "rank" : 1,
+        "month" : "MARCH",
+        "trailSize" : "VERY_HIGH"
+      }, {
+        "rank" : 1,
+        "month" : "APRIL",
+        "trailSize" : "HIGH"
+      }, {
+        "rank" : 1,
+        "month" : "MAY",
+        "trailSize" : "HIGH"
+      }, {
+        "rank" : 1,
+        "month" : "JUNE",
+        "trailSize" : "LOW"
+      }, {
+        "rank" : 1,
+        "month" : "JULY",
+        "trailSize" : "VERY_LOW"
+      }, {
+        "rank" : 1,
+        "month" : "AUGUST",
+        "trailSize" : "VERY_HIGH"
+      }, {
+        "rank" : 1,
+        "month" : "SEPTEMBER",
+        "trailSize" : "VERY_LOW"
+      }, {
+        "rank" : 1,
+        "month" : "OCTOBER",
+        "trailSize" : "VERY_LOW"
+      }, {
+        "rank" : 1,
+        "month" : "NOVEMBER",
+        "trailSize" : "LOW"
+      } ]
+    }, {
+      "artistUri" : "spotify:artist:6cSxzHrQgGc4I4Ck5Gewej",
+      "monthsStats" : [ {
+        "rank" : 4,
+        "month" : "JANUARY",
+        "trailSize" : "VERY_LOW"
+      }, {
+        "rank" : 4,
+        "month" : "FEBRUARY",
+        "trailSize" : "HIGH"
+      }, {
+        "rank" : 4,
+        "month" : "MARCH",
+        "trailSize" : "MEDIUM"
+      }, {
+        "rank" : 4,
+        "month" : "APRIL",
+        "trailSize" : "HIGH"
+      }, {
+        "rank" : 4,
+        "month" : "MAY",
+        "trailSize" : "HIGH"
+      }, {
+        "rank" : 4,
+        "month" : "JUNE",
+        "trailSize" : "MEDIUM"
+      }, {
+        "rank" : 2,
+        "month" : "JULY",
+        "trailSize" : "VERY_HIGH"
+      }, {
+        "rank" : 3,
+        "month" : "AUGUST",
+        "trailSize" : "LOW"
+      }, {
+        "rank" : 3,
+        "month" : "SEPTEMBER",
+        "trailSize" : "LOW"
+      }, {
+        "rank" : 3,
+        "month" : "OCTOBER",
+        "trailSize" : "MEDIUM"
+      }, {
+        "rank" : 3,
+        "month" : "NOVEMBER",
+        "trailSize" : "LOW"
+      } ]
+    }, {
+      "artistUri" : "spotify:artist:4qU7IJSReZnsLy5907Mtau",
+      "monthsStats" : [ {
+        "rank" : 3,
+        "month" : "JANUARY",
+        "trailSize" : "VERY_LOW"
+      }, {
+        "rank" : 3,
+        "month" : "FEBRUARY",
+        "trailSize" : "VERY_HIGH"
+      }, {
+        "rank" : 3,
+        "month" : "MARCH",
+        "trailSize" : "HIGH"
+      }, {
+        "rank" : 2,
+        "month" : "APRIL",
+        "trailSize" : "VERY_HIGH"
+      }, {
+        "rank" : 2,
+        "month" : "MAY",
+        "trailSize" : "VERY_HIGH"
+      }, {
+        "rank" : 2,
+        "month" : "JUNE",
+        "trailSize" : "HIGH"
+      }, {
+        "rank" : 3,
+        "month" : "JULY",
+        "trailSize" : "VERY_LOW"
+      }, {
+        "rank" : 2,
+        "month" : "AUGUST",
+        "trailSize" : "HIGH"
+      }, {
+        "rank" : 2,
+        "month" : "SEPTEMBER",
+        "trailSize" : "VERY_HIGH"
+      }, {
+        "rank" : 2,
+        "month" : "OCTOBER",
+        "trailSize" : "HIGH"
+      }, {
+        "rank" : 2,
+        "month" : "NOVEMBER",
+        "trailSize" : "HIGH"
+      } ]
+    }, {
+      "artistUri" : "spotify:artist:0wyMPXGfOuQzNR54ujR9Ix",
+      "monthsStats" : [ {
+        "rank" : 2,
+        "month" : "JANUARY",
+        "trailSize" : "LOW"
+      }, {
+        "rank" : 2,
+        "month" : "FEBRUARY",
+        "trailSize" : "VERY_HIGH"
+      }, {
+        "rank" : 2,
+        "month" : "MARCH",
+        "trailSize" : "HIGH"
+      }, {
+        "rank" : 3,
+        "month" : "APRIL",
+        "trailSize" : "HIGH"
+      }, {
+        "rank" : 3,
+        "month" : "MAY",
+        "trailSize" : "HIGH"
+      }, {
+        "rank" : 3,
+        "month" : "JUNE",
+        "trailSize" : "HIGH"
+      }, {
+        "rank" : 4,
+        "month" : "JULY",
+        "trailSize" : "VERY_LOW"
+      }, {
+        "rank" : 4,
+        "month" : "AUGUST",
+        "trailSize" : "LOW"
+      }, {
+        "rank" : 4,
+        "month" : "SEPTEMBER",
+        "trailSize" : "HIGH"
+      }, {
+        "rank" : 4,
+        "month" : "OCTOBER",
+        "trailSize" : "MEDIUM"
+      }, {
+        "rank" : 4,
+        "month" : "NOVEMBER",
+        "trailSize" : "LOW"
+      } ]
+    }, {
+      "artistUri" : "spotify:artist:3P3iJ6AlAdlb4tYAu00Fhk",
+      "monthsStats" : [ {
+        "rank" : 5,
+        "month" : "JANUARY",
+        "trailSize" : "VERY_LOW"
+      }, {
+        "rank" : 5,
+        "month" : "FEBRUARY",
+        "trailSize" : "LOW"
+      }, {
+        "rank" : 5,
+        "month" : "MARCH",
+        "trailSize" : "LOW"
+      }, {
+        "rank" : 5,
+        "month" : "APRIL",
+        "trailSize" : "MEDIUM"
+      }, {
+        "rank" : 5,
+        "month" : "MAY",
+        "trailSize" : "HIGH"
+      }, {
+        "rank" : 5,
+        "month" : "JUNE",
+        "trailSize" : "VERY_HIGH"
+      }, {
+        "rank" : 5,
+        "month" : "JULY",
+        "trailSize" : "VERY_LOW"
+      }, {
+        "rank" : 5,
+        "month" : "AUGUST",
+        "trailSize" : "MEDIUM"
+      }, {
+        "rank" : 5,
+        "month" : "SEPTEMBER",
+        "trailSize" : "MEDIUM"
+      }, {
+        "rank" : 5,
+        "month" : "OCTOBER",
+        "trailSize" : "HIGH"
+      }, {
+        "rank" : 5,
+        "month" : "NOVEMBER",
+        "trailSize" : "LOW"
+      } ]
+    } ],
+    "totalNumArtists" : 1630,
+    "insights" : [ {
+      "month" : "MAY",
+      "artistUri" : "spotify:artist:67qogtRNI0GjUr8PlaG6Zh",
+      "uri" : "spotify:artist:67qogtRNI0GjUr8PlaG6Zh",
+      "insightMetric" : {
+        "insightType" : "ARTIST_X_DAY_STREAK",
+        "value" : 3
+      }
+    }, {
+      "month" : "JANUARY",
+      "artistUri" : "spotify:artist:67qogtRNI0GjUr8PlaG6Zh",
+      "uri" : "spotify:track:46ZbeFHcvPbZT3z19WIKHZ",
+      "insightMetric" : {
+        "insightType" : "TRACK_X_DAY_STREAK",
+        "value" : 4
+      }
+    } ]
+  },
+  "archiveReports" : {
+    "archiveReports" : [ {
+      "columnQualifier" : "20250119",
+      "minutesListened" : 0,
+      "reason" : "BIGGEST_TOP_ARTIST_DAY",
+      "title" : "The day you let Zeds Dead headline every set from dusk to midnight",
+      "description" : "Late evening opened with a gentle folk run—Noah Kahan, Lord Huron, Caamp—before Zeds Dead took over for a marathon of dubstep, house, and future bass. Afternoon and night blurred into high-energy repeats of “Feels Like You” and “Pleasure Seeker,” with Zeds Dead anchoring 112 minutes. 362 minutes, 130 tracks, 112 artists—your most Zeds Dead–packed day of the year.",
+      "filedUnderTags" : "[all-in on bass, late-night surge]"
+    }, {
+      "columnQualifier" : "20250325",
+      "minutesListened" : 0,
+      "reason" : "MOST_DIVERSE_DAY",
+      "title" : "The day you let your queue wander from folk campfires to rave afterglow",
+      "description" : "Overnight, you drifted from Kishi Bashi’s chamber pop through indie folk and bluegrass, then let the afternoon detour into EDM, house, and future bass—before returning to folk and indie rock for a final evening stretch. 481 minutes, 133 tracks, 143 artists—a genre-spanning set on your most diverse day of the year.",
+      "filedUnderTags" : "[playlist detours, soundscape sampler]"
+    }, {
+      "columnQualifier" : "20250202",
+      "minutesListened" : 0,
+      "reason" : "BIGGEST_MUSIC_LISTENING_DAY",
+      "title" : "The day you turned 536 minutes into a genre relay from bass drops to bluegrass",
+      "description" : "You launched past midnight with a high-voltage run of dubstep and EDM—Jauz, Excision, Zeds Dead—before sunrise drifted you into indie folk with Sons Of The East and Richy Mitch & The Coal Miners. Afternoon and evening mixed house, trap, and a final stretch of cozy folk, looping “Hard To Tell” and “California” for good measure. 536 minutes, 136 tracks, 162 artists—your biggest music day, spanning your year’s top sounds.",
+      "filedUnderTags" : "[genre marathon, all-night circuit]"
+    }, {
+      "columnQualifier" : "20251025",
+      "minutesListened" : 0,
+      "reason" : "BIGGEST_PODCAST_LISTENING_DAY",
+      "title" : "The day you let a single podcast run the whole show",
+      "description" : "From late morning to evening, you settled in for an uninterrupted run through “Ten Minute Podcast Compilations,” letting episodes roll from “Big Huge 20 Year Old Fat Piece of S**t” to “In the Army Nah.” No music, just 290 minutes, 4 episodes, 1 podcast—your biggest podcast day, and a marathon even your annual stats would nod at.",
+      "filedUnderTags" : "[podcast marathon, binge listening]"
+    }, {
+      "columnQualifier" : "20250201",
+      "minutesListened" : 0,
+      "reason" : "MOST_ENERGETIC_DAY",
+      "title" : "The day you let the BPMs chase the sunrise and the folk settle in after dark",
+      "description" : "Overnight, you ran a relay of high-octane EDM, dubstep, and house—Blair Muir, GRiZ, John Summit, and ZEVY powering through with “Dance With Your Ghost” on repeat. Afternoon shifted gears into indie folk and country, with Caamp and Tyler Childers bringing a warm-down. 438 minutes, 127 tracks, 176 artists—your most energetic day of the year.",
+      "filedUnderTags" : "[afterburner session, late-night charge]"
+    } ]
+  }
+}

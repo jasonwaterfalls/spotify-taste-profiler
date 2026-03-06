@@ -1,0 +1,405 @@
+{
+  "stats" : [ {
+    "date" : "2026-02-23",
+    "streamCount" : 0,
+    "secondsPlayed" : 0,
+    "topTracks" : [ {
+      "name" : "Backseat",
+      "streamCount" : 6,
+      "secondsPlayed" : 1229
+    }, {
+      "name" : "Changes",
+      "streamCount" : 4,
+      "secondsPlayed" : 684
+    }, {
+      "name" : "Masquerading as a Star",
+      "streamCount" : 4,
+      "secondsPlayed" : 657
+    }, {
+      "name" : "Friends",
+      "streamCount" : 4,
+      "secondsPlayed" : 462
+    }, {
+      "name" : "Blood",
+      "streamCount" : 3,
+      "secondsPlayed" : 892
+    }, {
+      "name" : "Unknown Legend",
+      "streamCount" : 3,
+      "secondsPlayed" : 762
+    }, {
+      "name" : "Funeral Parking Only",
+      "streamCount" : 3,
+      "secondsPlayed" : 600
+    }, {
+      "name" : "You'll See Blue",
+      "streamCount" : 3,
+      "secondsPlayed" : 491
+    }, {
+      "name" : "The Story",
+      "streamCount" : 3,
+      "secondsPlayed" : 477
+    }, {
+      "name" : "Whiskey Whiskey",
+      "streamCount" : 3,
+      "secondsPlayed" : 413
+    } ],
+    "topArtists" : [ {
+      "name" : "Balu Brigada",
+      "streamCount" : 7,
+      "secondsPlayed" : 1448
+    }, {
+      "name" : "South Summit",
+      "streamCount" : 4,
+      "secondsPlayed" : 684
+    }, {
+      "name" : "Sub Focus",
+      "streamCount" : 4,
+      "secondsPlayed" : 660
+    }, {
+      "name" : "GoldenOak",
+      "streamCount" : 4,
+      "secondsPlayed" : 657
+    }, {
+      "name" : "Brandi Carlile",
+      "streamCount" : 4,
+      "secondsPlayed" : 646
+    }, {
+      "name" : "SPACE&AGES",
+      "streamCount" : 4,
+      "secondsPlayed" : 462
+    }, {
+      "name" : "MEDUZA",
+      "streamCount" : 4,
+      "secondsPlayed" : 466
+    }, {
+      "name" : "The Middle East",
+      "streamCount" : 3,
+      "secondsPlayed" : 892
+    }, {
+      "name" : "Calvin Harris",
+      "streamCount" : 4,
+      "secondsPlayed" : 879
+    }, {
+      "name" : "Shovels & Rope",
+      "streamCount" : 3,
+      "secondsPlayed" : 762
+    } ],
+    "topGenres" : [ ]
+  }, {
+    "date" : "2026-02-16",
+    "streamCount" : 0,
+    "secondsPlayed" : 0,
+    "topTracks" : [ {
+      "name" : "Woman in White",
+      "streamCount" : 3,
+      "secondsPlayed" : 1411
+    }, {
+      "name" : "Sleep Louder",
+      "streamCount" : 3,
+      "secondsPlayed" : 744
+    }, {
+      "name" : "Like A G6 (with Naeleck)",
+      "streamCount" : 3,
+      "secondsPlayed" : 315
+    }, {
+      "name" : "The View Between Villages",
+      "streamCount" : 2,
+      "secondsPlayed" : 1483
+    }, {
+      "name" : "East Coast",
+      "streamCount" : 2,
+      "secondsPlayed" : 1449
+    }, {
+      "name" : "Smoke & Fire (Live)",
+      "streamCount" : 2,
+      "secondsPlayed" : 1417
+    }, {
+      "name" : "The Gold",
+      "streamCount" : 2,
+      "secondsPlayed" : 954
+    }, {
+      "name" : "Tigersharks",
+      "streamCount" : 2,
+      "secondsPlayed" : 741
+    }, {
+      "name" : "Born in the Right Country",
+      "streamCount" : 2,
+      "secondsPlayed" : 635
+    }, {
+      "name" : "Walking in Memphis",
+      "streamCount" : 2,
+      "secondsPlayed" : 584
+    } ],
+    "topArtists" : [ {
+      "name" : "Zeds Dead",
+      "streamCount" : 6,
+      "secondsPlayed" : 833
+    }, {
+      "name" : "Noah Kahan",
+      "streamCount" : 4,
+      "secondsPlayed" : 1615
+    }, {
+      "name" : "Current Swell",
+      "streamCount" : 3,
+      "secondsPlayed" : 1411
+    }, {
+      "name" : "Dom Louis",
+      "streamCount" : 3,
+      "secondsPlayed" : 744
+    }, {
+      "name" : "Timmy Trumpet",
+      "streamCount" : 3,
+      "secondsPlayed" : 315
+    }, {
+      "name" : "Adventure Club",
+      "streamCount" : 3,
+      "secondsPlayed" : 591
+    }, {
+      "name" : "MashBit",
+      "streamCount" : 3,
+      "secondsPlayed" : 379
+    }, {
+      "name" : "ero808",
+      "streamCount" : 3,
+      "secondsPlayed" : 494
+    }, {
+      "name" : "HAFFWAY",
+      "streamCount" : 2,
+      "secondsPlayed" : 1449
+    }, {
+      "name" : "Arcy Drive",
+      "streamCount" : 2,
+      "secondsPlayed" : 1417
+    } ],
+    "topGenres" : [ ]
+  }, {
+    "date" : "2026-02-09",
+    "streamCount" : 0,
+    "secondsPlayed" : 0,
+    "topTracks" : [ {
+      "name" : "Marigolds",
+      "streamCount" : 2,
+      "secondsPlayed" : 454
+    }, {
+      "name" : "Valium",
+      "streamCount" : 2,
+      "secondsPlayed" : 332
+    }, {
+      "name" : "Alone (Live at Red Rocks)",
+      "streamCount" : 2,
+      "secondsPlayed" : 317
+    }, {
+      "name" : "Tennis Court - Flume Remix",
+      "streamCount" : 1,
+      "secondsPlayed" : 363
+    }, {
+      "name" : "Escape - Subtronics Remix",
+      "streamCount" : 1,
+      "secondsPlayed" : 259
+    }, {
+      "name" : "Bullet Train (feat. Joni Fatora)",
+      "streamCount" : 1,
+      "secondsPlayed" : 245
+    }, {
+      "name" : "Baddadan (feat. IRAH, Flowdan, Trigga & Takura)",
+      "streamCount" : 1,
+      "secondsPlayed" : 221
+    }, {
+      "name" : "One Who Lost",
+      "streamCount" : 1,
+      "secondsPlayed" : 216
+    }, {
+      "name" : "Nirvana",
+      "streamCount" : 1,
+      "secondsPlayed" : 212
+    }, {
+      "name" : "Loving Me",
+      "streamCount" : 1,
+      "secondsPlayed" : 211
+    } ],
+    "topArtists" : [ {
+      "name" : "Andrea Bejar",
+      "streamCount" : 2,
+      "secondsPlayed" : 454
+    }, {
+      "name" : "NO CIGAR",
+      "streamCount" : 2,
+      "secondsPlayed" : 332
+    }, {
+      "name" : "Trampled by Turtles",
+      "streamCount" : 2,
+      "secondsPlayed" : 317
+    }, {
+      "name" : "Jauz",
+      "streamCount" : 2,
+      "secondsPlayed" : 275
+    }, {
+      "name" : "Moontricks",
+      "streamCount" : 2,
+      "secondsPlayed" : 392
+    }, {
+      "name" : "Reuben And The Dark",
+      "streamCount" : 2,
+      "secondsPlayed" : 364
+    }, {
+      "name" : "Ben Howard",
+      "streamCount" : 1,
+      "secondsPlayed" : 429
+    }, {
+      "name" : "Treetop Flyers",
+      "streamCount" : 1,
+      "secondsPlayed" : 412
+    }, {
+      "name" : "Lorde",
+      "streamCount" : 1,
+      "secondsPlayed" : 363
+    }, {
+      "name" : "Kitchen Dwellers",
+      "streamCount" : 1,
+      "secondsPlayed" : 356
+    } ],
+    "topGenres" : [ ]
+  } ],
+  "highlights" : [ {
+    "date" : "2026-03-01",
+    "highlightType" : "UNLIKE_COMBINATION",
+    "unlikeCombinationHighlight" : {
+      "firstEntity" : "Morse Code",
+      "secondEntity" : "Babatunde - VIP"
+    }
+  }, {
+    "date" : "2026-02-22",
+    "highlightType" : "STREAKS",
+    "streaksHighlight" : {
+      "entity" : "Sleep Louder",
+      "dayStreaks" : 3
+    }
+  }, {
+    "date" : "2026-02-15",
+    "highlightType" : "PROPORTION_LISTENING_ENTITY",
+    "proportionListeningHighlight" : {
+      "entity" : "spotify:playlist:37i9dQZEVXcKuXhNzHWibb",
+      "listeningPercentage" : 81.09199205823958
+    }
+  }, {
+    "date" : "2026-02-08",
+    "highlightType" : "PROPORTION_LISTENING_ENTITY",
+    "proportionListeningHighlight" : {
+      "entity" : "spotify:playlist:37i9dQZEVXcKuXhNzHWibb",
+      "listeningPercentage" : 73.9661393283375
+    }
+  }, {
+    "date" : "2026-02-01",
+    "highlightType" : "MILESTONE",
+    "multiEntityMilestoneHighlight" : {
+      "entities" : [ "Sumbuck", "Jauz", "Noah Kahan", "Tigersharks", "Yellow Lights", "The View Between Villages", "Sleep Louder", "Love Letter (Live) (ODESZA VIP Remix)", "East Coast" ],
+      "milestoneListeningSeconds" : 44592
+    }
+  }, {
+    "date" : "2026-01-25",
+    "highlightType" : "PROPORTION_LISTENING_ENTITY",
+    "proportionListeningHighlight" : {
+      "entity" : "spotify:playlist:37i9dQZEVXcKuXhNzHWibb",
+      "listeningPercentage" : 64.34219380888291
+    }
+  }, {
+    "date" : "2026-01-18",
+    "highlightType" : "ON_REPEAT",
+    "onRepeatHighlight" : {
+      "entity" : "Sleep Louder",
+      "streamCount" : 5
+    }
+  }, {
+    "date" : "2026-01-11",
+    "highlightType" : "UNLIKE_COMBINATION",
+    "unlikeCombinationHighlight" : {
+      "firstEntity" : "Penny and Sparrow",
+      "secondEntity" : "POLTERGST"
+    }
+  }, {
+    "date" : "2026-01-04",
+    "highlightType" : "PROPORTION_LISTENING_ENTITY",
+    "proportionListeningHighlight" : {
+      "entity" : "painted trails",
+      "listeningPercentage" : 47.98017405873319
+    }
+  }, {
+    "date" : "2025-12-28",
+    "highlightType" : "STREAKS",
+    "streaksHighlight" : {
+      "entity" : "Wait for Me",
+      "dayStreaks" : 3
+    }
+  }, {
+    "date" : "2025-12-21",
+    "highlightType" : "MILESTONE",
+    "milestoneHighlight" : {
+      "entity" : "spotify:playlist:37i9dQZEVXcKuXhNzHWibb",
+      "milestoneListeningSeconds" : 22622
+    }
+  }, {
+    "date" : "2025-12-14",
+    "highlightType" : "ON_REPEAT",
+    "onRepeatHighlight" : {
+      "entity" : "All the Debts I Owe",
+      "streamCount" : 5
+    }
+  }, {
+    "date" : "2025-12-07",
+    "highlightType" : "STREAKS",
+    "streaksHighlight" : {
+      "entity" : "Mumford & Sons",
+      "dayStreaks" : 4
+    }
+  }, {
+    "date" : "2025-11-30",
+    "highlightType" : "PROPORTION_LISTENING_ENTITY",
+    "proportionListeningHighlight" : {
+      "entity" : "〰️ oregon trail 〰️",
+      "listeningPercentage" : 33.25863496857797
+    }
+  }, {
+    "date" : "2025-11-23",
+    "highlightType" : "STREAKS",
+    "streaksHighlight" : {
+      "entity" : "Caamp",
+      "dayStreaks" : 5
+    }
+  }, {
+    "date" : "2025-11-16",
+    "highlightType" : "MILESTONE",
+    "multiEntityMilestoneHighlight" : {
+      "entities" : [ "Arcy Drive", "Richy Mitch & The Coal Miners", "John Summit", "Smoke & Fire (Live)", "The Breach", "Born in the Right Country", "Dogwood Trees", "Eyes Don't Lie", "The Last Of The Honey Bees" ],
+      "milestoneListeningSeconds" : 44630
+    }
+  }, {
+    "date" : "2025-11-09",
+    "highlightType" : "PROPORTION_LISTENING_ENTITY",
+    "proportionListeningHighlight" : {
+      "entity" : "spotify:playlist:37i9dQZEVXcKuXhNzHWibb",
+      "listeningPercentage" : 57.58625467645836
+    }
+  }, {
+    "date" : "2025-11-02",
+    "highlightType" : "ON_REPEAT",
+    "onRepeatHighlight" : {
+      "entity" : "End of Beginning",
+      "streamCount" : 11
+    }
+  }, {
+    "date" : "2025-10-26",
+    "highlightType" : "PROPORTION_LISTENING_ENTITY",
+    "proportionListeningHighlight" : {
+      "entity" : "spotify:playlist:37i9dQZEVXcKuXhNzHWibb",
+      "listeningPercentage" : 99.64275081869603
+    }
+  }, {
+    "date" : "2025-10-05",
+    "highlightType" : "PROPORTION_LISTENING_ENTITY",
+    "proportionListeningHighlight" : {
+      "entity" : "〰️ oregon trail 〰️",
+      "listeningPercentage" : 99.80081885581498
+    }
+  } ]
+}

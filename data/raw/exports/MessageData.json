@@ -1,0 +1,51 @@
+{
+  "spotify:chat:2KJVmU7JmLOAnjuIw5FQxi" : {
+    "members" : [ "Griffen" ],
+    "messages" : [ {
+      "time" : "2021-08-19T23:55:45.551Z",
+      "from" : "Griffen",
+      "message" : "spotify:track:3pjeJVSQXB2aaZOIEKNYvd",
+      "uri" : "spotify:chat-message:3EhJkhSDlfXzSu37dJb4cr"
+    }, {
+      "time" : "2021-11-22T18:10:36.228Z",
+      "from" : "silas eliott",
+      "message" : "spotify:user:ei435fp3typ1z999xj80i2yop",
+      "uri" : "spotify:chat-message:0uufUyjCKwe54KVMkGtGI1"
+    }, {
+      "time" : "2021-11-22T18:17:55.357Z",
+      "from" : "silas eliott",
+      "message" : "spotify:playlist:6fYjDvimgn2D9Z324kIzQR",
+      "uri" : "spotify:chat-message:75fRxSwV2qSwPzmhDkGF0E"
+    }, {
+      "time" : "2023-07-31T22:51:09.274Z",
+      "from" : "Griffen",
+      "message" : "spotify:track:0UapLurjls7TjbtsX5QW7l",
+      "uri" : "spotify:chat-message:28CYPOd7vNSbJ04sIdNDMd"
+    }, {
+      "time" : "2023-07-31T23:02:04.171Z",
+      "from" : "Griffen",
+      "message" : "spotify:track:1FjHxl8B28sXj7eVfxdST4",
+      "uri" : "spotify:chat-message:6lacO1DYteRLPTCqwieKHy"
+    }, {
+      "time" : "2025-12-04T12:28:02.891Z",
+      "from" : "silas eliott",
+      "message" : "spotify:track:1XxRYmDKuABtbtCozx3pA2",
+      "uri" : "spotify:chat-message:1zFeQUPZHJOcr9SpDbiPjw"
+    }, {
+      "time" : "2025-12-04T12:37:37.634Z",
+      "from" : "Griffen",
+      "message" : "spotify:track:54Md82ROhCSrlc2Ns3xcHQ",
+      "uri" : "spotify:chat-message:26SmwKZoAvM78CZ2sbzQnb"
+    }, {
+      "time" : "2026-01-02T23:09:04.620Z",
+      "from" : "Griffen",
+      "message" : "spotify:track:6R81LNxCNqY9c1TXCuyvXq?si=KJ7aUvsMQEuJIYjtywdm_Q",
+      "uri" : "spotify:chat-message:5AvMQDPDviWUQGmzxLrh0r"
+    }, {
+      "time" : "2026-01-13T11:20:01.678Z",
+      "from" : "silas eliott",
+      "message" : "spotify:playlist:1TCXUbpTuN71477f617UPL",
+      "uri" : "spotify:chat-message:7s1bx0wzyrvU8UTzZeOu7g"
+    } ]
+  }
+}

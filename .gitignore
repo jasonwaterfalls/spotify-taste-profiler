@@ -1,0 +1,12 @@
+.env
+.venv/
+data/raw/api/
+data/normalized/
+data/output/
+*.csv
+__pycache__/
+*.pyc
+.DS_Store
+*.zip
+archive/
+.claude/
