@@ -5,7 +5,7 @@ import json
 from pathlib import Path
 
 from .cache import CacheManager
-from .client import SpotifyClient
+from .client import SpotifyClient, QuotaExceeded
 
 RESOLUTION_CACHE_KEY = "resolved_track_ids"
 
@@ -62,23 +62,41 @@ def _build_name_index(raw):
     return index
 
 
-def _fuzzy_match(artist, track, index, threshold=0.90):
-    """Try fuzzy matching against the name index."""
+def _build_artist_index(name_index):
+    """Group name_index entries by artist for fast fuzzy lookup."""
+    from collections import defaultdict
+    artist_tracks = defaultdict(list)  # artist_lower -> [(track_lower, tid)]
+    for (artist, track), tid in name_index.items():
+        artist_tracks[artist].append((track, tid))
+    return artist_tracks
+
+
+def _fuzzy_match(artist, track, name_index, threshold=0.90, _artist_index={}):
+    """Try fuzzy matching. Uses artist-grouped index for speed."""
+    if not _artist_index:
+        _artist_index.update(_build_artist_index(name_index))
+
     artist_lower = artist.lower()
     track_lower = track.lower()
 
+    # Only compare against artists with similar names
     best_score = 0
     best_id = None
 
-    for (idx_artist, idx_track), tid in index.items():
+    for idx_artist, track_list in _artist_index.items():
+        # Quick length filter before expensive comparison
+        if abs(len(artist_lower) - len(idx_artist)) > 5:
+            continue
         artist_ratio = difflib.SequenceMatcher(None, artist_lower, idx_artist).ratio()
         if artist_ratio < 0.85:
             continue
-        track_ratio = difflib.SequenceMatcher(None, track_lower, idx_track).ratio()
-        combined = (artist_ratio + track_ratio) / 2
-        if combined > best_score and combined >= threshold:
-            best_score = combined
-            best_id = tid
+        # This artist is a match — now check tracks
+        for idx_track, tid in track_list:
+            track_ratio = difflib.SequenceMatcher(None, track_lower, idx_track).ratio()
+            combined = (artist_ratio + track_ratio) / 2
+            if combined > best_score and combined >= threshold:
+                best_score = combined
+                best_id = tid
 
     return best_id
 
@@ -144,7 +162,12 @@ def resolve_streaming_history(raw, client: SpotifyClient, cache: CacheManager, s
                     print(f"    ...{i + 1}/{len(still_unresolved)}")
                     cache.set(RESOLUTION_CACHE_KEY, resolved_cache)  # checkpoint
                 cache_key = f"{artist}|||{track}"
-                tid = client.search_track(artist, track)
+                try:
+                    tid = client.search_track(artist, track)
+                except QuotaExceeded:
+                    cache.set(RESOLUTION_CACHE_KEY, resolved_cache)
+                    print(f"  Phase 3 (search API): {search_resolved} resolved before quota hit — progress saved, re-run tomorrow to continue")
+                    break
                 if tid:
                     unique_combos[(artist, track)] = tid
                     resolved_cache[cache_key] = tid

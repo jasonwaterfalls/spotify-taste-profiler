@@ -20,6 +20,8 @@ TTL_ARTISTS = 720  # 30 days
 
 @dataclass
 class RawData:
+    export_track_metadata: dict = field(default_factory=dict)  # track_id -> API track object (from /v1/tracks)
+
     playlists: list = field(default_factory=list)
     playlist_tracks: dict = field(default_factory=dict)  # playlist_id -> [items]
     saved_tracks: list = field(default_factory=list)
@@ -54,23 +56,44 @@ def extract_api_data(client: SpotifyClient, cache: CacheManager, force=False) ->
         cache.set("playlists", raw.playlists)
     print(f"    {len(raw.playlists)} playlists")
 
-    # -- Playlist tracks --
+    # -- Playlist tracks (try API first, fall back to export files) --
+    # Probe with the first uncached playlist to check if the endpoint is accessible.
+    # If blocked, skip all remaining playlists immediately (circuit breaker handles it).
+    api_playlist_track_count = 0
+    playlist_api_blocked = False
+
+    # Check if any are already cached (then we know API was working before)
+    any_cached = any(
+        cache.get(f"playlist_tracks_{pl['id']}", TTL_PLAYLISTS)
+        for pl in raw.playlists if pl
+    )
+
     for pl in raw.playlists:
-        if not pl:
+        if not pl or playlist_api_blocked:
             continue
         pid = pl["id"]
         pname = pl["name"]
         cached_tracks = None if force else cache.get(f"playlist_tracks_{pid}", TTL_PLAYLISTS)
-        if cached_tracks:
+        if cached_tracks is not None:
             raw.playlist_tracks[pid] = cached_tracks
+            api_playlist_track_count += len(cached_tracks)
         else:
-            print(f"    Fetching tracks: {pname}")
             tracks = client.get_playlist_tracks(pid)
-            raw.playlist_tracks[pid] = tracks
-            cache.set(f"playlist_tracks_{pid}", tracks)
+            if tracks:
+                raw.playlist_tracks[pid] = tracks
+                cache.set(f"playlist_tracks_{pid}", tracks)
+                api_playlist_track_count += len(tracks)
+            else:
+                # Either empty playlist or 403 — check circuit breaker
+                raw.playlist_tracks[pid] = []
+                if client._blocked:
+                    playlist_api_blocked = True
+                    print(f"    ⚠ Playlist tracks API blocked (403) — using export files instead")
 
-    total_pl_tracks = sum(len(t) for t in raw.playlist_tracks.values())
-    print(f"    {total_pl_tracks} total playlist tracks")
+    if api_playlist_track_count > 0:
+        print(f"    {api_playlist_track_count} playlist tracks via API")
+    elif not playlist_api_blocked and not any_cached:
+        print(f"    ⚠ Playlist tracks returned 0 — will use export files instead")
 
     # -- Top tracks (all 3 time ranges) --
     for tr in ("short_term", "medium_term", "long_term"):
@@ -147,7 +170,8 @@ def extract_api_data(client: SpotifyClient, cache: CacheManager, force=False) ->
 
     print(f"    {len(raw.audio_features)}/{len(all_track_ids)} tracks have audio features")
 
-    # -- Artist details (only fetch uncached) --
+    # -- Artist details --
+    # First try /v1/artists (may 403 on basic-tier apps)
     all_artist_ids = set()
     for item in raw.saved_tracks:
         track = (item.get("track") or item.get("item") or {})
@@ -182,11 +206,27 @@ def extract_api_data(client: SpotifyClient, cache: CacheManager, force=False) ->
         for a in artists:
             if a and a.get("id"):
                 raw.artist_details[a["id"]] = a
-        cache.set("artist_details", raw.artist_details)
-    else:
-        print("  Artist details: all cached")
+        if raw.artist_details:
+            cache.set("artist_details", raw.artist_details)
 
-    print(f"    {len(raw.artist_details)}/{len(all_artist_ids)} artists have details")
+    # Fallback: use /me/top/artists (always works) to get genre data
+    if not raw.artist_details:
+        print("  Falling back to top artists for genre data...")
+        for tr in ("short_term", "medium_term", "long_term"):
+            cached_top = None if force else cache.get(f"top_artists_{tr}", TTL_TOP)
+            if cached_top:
+                top_artists = cached_top
+            else:
+                top_artists = client.get_top_artists(tr)
+                cache.set(f"top_artists_{tr}", top_artists)
+            for a in top_artists:
+                if a and a.get("id") and a["id"] not in raw.artist_details:
+                    raw.artist_details[a["id"]] = a
+        if raw.artist_details:
+            cache.set("artist_details", raw.artist_details)
+        print(f"    Got genre data for {len(raw.artist_details)} top artists")
+    else:
+        print(f"    {len(raw.artist_details)}/{len(all_artist_ids)} artists have details")
 
     return raw
 
@@ -282,3 +322,71 @@ def load_export_files(raw: RawData):
         print("    Follow: loaded")
 
     return raw
+
+
+def enrich_export_tracks(raw: RawData, client: SpotifyClient, cache: CacheManager, force=False):
+    """Fetch full track metadata for tracks found in export playlists but not in API data.
+
+    This fills the gap when the playlist tracks API endpoint is restricted (403).
+    Uses /v1/tracks which is a basic catalog endpoint and should be accessible.
+    """
+    # Collect all track IDs we already have full metadata for
+    known_ids = set()
+    for item in raw.saved_tracks:
+        t = item.get("track") or item.get("item") or {}
+        if t.get("id"):
+            known_ids.add(t["id"])
+    for tr_list in raw.top_tracks.values():
+        for t in tr_list:
+            if t.get("id"):
+                known_ids.add(t["id"])
+    for item in raw.recently_played:
+        t = item.get("track") or item.get("item") or {}
+        if t and t.get("id"):
+            known_ids.add(t["id"])
+
+    # Collect track IDs from export playlists that we DON'T have metadata for
+    export_ids = set()
+    for pl in raw.export_playlists:
+        if not isinstance(pl, dict):
+            continue
+        for item in pl.get("items", []):
+            if not isinstance(item, dict):
+                continue
+            track = item.get("track", {})
+            if not isinstance(track, dict):
+                continue
+            uri = track.get("trackUri", "")
+            if uri.startswith("spotify:track:"):
+                tid = uri.split(":")[-1]
+                if tid not in known_ids:
+                    export_ids.add(tid)
+
+    if not export_ids:
+        print(f"    Export playlists: all track IDs already have metadata")
+        return
+
+    # Check cache
+    cached = None if force else cache.get("export_track_metadata", ttl_hours=168)
+    if cached:
+        raw.export_track_metadata = cached
+        already_cached = set(cached.keys())
+        new_ids = list(export_ids - already_cached)
+    else:
+        raw.export_track_metadata = {}
+        new_ids = list(export_ids)
+
+    if not new_ids:
+        print(f"    Export track metadata: all cached ({len(raw.export_track_metadata)} tracks)")
+        return
+
+    print(f"    Fetching metadata for {len(new_ids)} tracks from export playlists...")
+    tracks = client.get_tracks_batch(new_ids)
+    if tracks:
+        for t in tracks:
+            if t and t.get("id"):
+                raw.export_track_metadata[t["id"]] = t
+        cache.set("export_track_metadata", raw.export_track_metadata)
+        print(f"    Got metadata for {len(raw.export_track_metadata)} export-only tracks")
+    else:
+        print(f"    ℹ Playlist tracks will use export name/artist/album data (API restricted)")

@@ -6,7 +6,7 @@ import sys
 from .auth import get_access_token
 from .cache import CacheManager
 from .client import SpotifyClient
-from .extract import extract_api_data, load_export_files, RawData
+from .extract import extract_api_data, load_export_files, enrich_export_tracks, RawData
 from .resolve import resolve_streaming_history
 from .normalize import normalize
 from .profile import build_profile
@@ -27,6 +27,7 @@ def run_all(force_refresh=False, skip_resolve=False):
     print("[2/5] Extracting data...")
     raw = extract_api_data(client, cache, force=force_refresh)
     load_export_files(raw)
+    enrich_export_tracks(raw, client, cache, force=force_refresh)
     print()
 
     # Resolve streaming history

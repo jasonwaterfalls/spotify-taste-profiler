@@ -217,29 +217,89 @@ def normalize(raw, resolved_history):
             if not stats["last_played"] or end_time > stats["last_played"]:
                 stats["last_played"] = end_time
 
-    # -- 8. Export playlists (broader coverage from Playlist1/2.json) --
+    # -- 8. Export playlists (primary source when API playlist tracks are blocked) --
     print("  Merging export playlists...")
     playlist_membership = []
+    export_new = 0
+    export_linked = 0
+
     for pl in raw.export_playlists:
         if not isinstance(pl, dict):
             continue
         name = pl.get("name", "")
         items = pl.get("items", [])
         track_ids = []
+
         for item in items:
             if not isinstance(item, dict):
                 continue
-            uri = item.get("track", {}).get("trackUri", "") if isinstance(item.get("track"), dict) else ""
-            if uri.startswith("spotify:track:"):
-                tid = uri.split(":")[-1]
-                track_ids.append(tid)
-                if tid in tracks and name not in tracks[tid]["sources"]["playlists"]:
+            track_node = item.get("track", {})
+            if not isinstance(track_node, dict):
+                continue
+            uri = track_node.get("trackUri", "")
+            if not uri.startswith("spotify:track:"):
+                continue
+            tid = uri.split(":")[-1]
+            track_ids.append(tid)
+
+            if tid in tracks:
+                # Already known — just add playlist membership
+                if name not in tracks[tid]["sources"]["playlists"]:
                     tracks[tid]["sources"]["playlists"].append(name)
+                    export_linked += 1
+            else:
+                # New track — build from enriched metadata if available,
+                # fall back to sparse export data
+                api_obj = raw.export_track_metadata.get(tid)
+                if api_obj:
+                    _ensure_track(api_obj)
+                    if tid in tracks:
+                        tracks[tid]["sources"]["playlists"].append(name)
+                        export_new += 1
+                else:
+                    # Minimal record from export data (no track_id from API, just name)
+                    year = None
+                    tracks[tid] = {
+                        "track_id": tid,
+                        "name": track_node.get("trackName", ""),
+                        "artist_ids": [],
+                        "artist_names": [track_node.get("artistName", "")],
+                        "album_name": track_node.get("albumName", ""),
+                        "album_id": None,
+                        "release_date": "",
+                        "release_year": None,
+                        "release_decade": "unknown",
+                        "duration_ms": None,
+                        "popularity": None,
+                        "explicit": None,
+                        "audio_features": None,
+                        "sources": {
+                            "saved": False,
+                            "saved_at": None,
+                            "playlists": [name],
+                            "top_rank": {"short_term": None, "medium_term": None, "long_term": None},
+                            "recently_played": False,
+                            "in_library_export": False,
+                            "in_streaming_history": False,
+                        },
+                        "streaming_stats": {
+                            "total_plays": 0,
+                            "total_ms_played": 0,
+                            "first_played": None,
+                            "last_played": None,
+                            "full_listens": 0,
+                            "skips": 0,
+                        },
+                    }
+                    export_new += 1
+
         playlist_membership.append({
             "name": name,
             "track_count": len(track_ids),
             "track_ids": track_ids,
         })
+
+    print(f"    Export playlists: {export_new} new tracks added, {export_linked} playlist links added")
 
     # -- Build artist registry --
     print("  Building artist registry...")
